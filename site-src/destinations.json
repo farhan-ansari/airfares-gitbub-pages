@@ -1,0 +1,56 @@
+[
+  {
+    "id":"paris","name":"Paris","country":"France","region":"Europe","tag":"City escape","nights":7,"gateway":"New York (JFK)","price":"1,750","alt":"The Eiffel Tower beside the Seine under a pink evening sky",
+    "intro":"Follow the Seine from the bookstalls of the Latin Quarter to the gardens of the Louvre. A week leaves room for both the big collections and mornings spent doing little more than choosing a neighborhood bakery.",
+    "stops":["Walk the banks of the Seine between the Louvre and the Eiffel Tower.","Set aside a morning for the paintings in the former railway station at the Mus&eacute;e d'Orsay.","Climb the lanes of Montmartre before dinner back down the hill."],
+    "source":"https://www.expedia.com/Europe.d6022967.Destination-Travel-Guides","basis":"Expedia's typical week in Paris","photo":"https://images.unsplash.com/photo-1502602898657-3e91760cbb34"
+  },
+  {
+    "id":"new-york","name":"New York","country":"United States","region":"Americas","tag":"City escape","nights":2,"gateway":"Atlanta (ATL)","price":"500","alt":"Empire State Building and the Manhattan skyline at sunset",
+    "intro":"Spend a long weekend between Manhattan and Brooklyn. Keep one day for the avenues and galleries uptown and another for the waterfront, where the skyline becomes easier to take in.",
+    "stops":["Start early on the Brooklyn Bridge and stop for coffee in Dumbo.","Pair a walk in Central Park with an afternoon on Museum Mile.","Take the Staten Island Ferry for harbor views from the water."],
+    "source":"https://www.expedia.com/Manhattan.d129440.Destination-Travel-Guides","basis":"Expedia's two-night Atlanta to Manhattan package","photo":"https://images.unsplash.com/photo-1485871981521-5b1fd3805eee"
+  },
+  {
+    "id":"bangkok","name":"Bangkok","country":"Thailand","region":"Asia","tag":"Food & culture","nights":4,"gateway":"Los Angeles (LAX)","price":"1,050","alt":"Neon signs and street vendors on a wet night in Bangkok's Chinatown",
+    "intro":"Let the Chao Phraya be your route through Bangkok. Riverside temples make an easy morning pair, while the food stalls along Yaowarat Road give evenings a very different rhythm.",
+    "stops":["Visit Wat Pho and cross the river by ferry to Wat Arun.","Explore the flower stalls at Pak Khlong Talat.","Save an evening for noodles and grilled seafood in Chinatown."],
+    "source":"https://www.expedia.com/Bangkok-Province.d553248627840640450.Destination-Travel-Guides","basis":"Expedia's four-night Los Angeles to Bangkok package","photo":"https://images.unsplash.com/photo-1508009603885-50cf7c579365"
+  },
+  {
+    "id":"london","name":"London","country":"United Kingdom","region":"Europe","tag":"Arts & history","nights":7,"gateway":"New York (JFK)","price":"1,800","alt":"Tower Bridge and the winding Thames seen from above",
+    "intro":"Build a London week around its neighborhoods rather than its Tube map. Walk the South Bank between performances and galleries, then spend a day east among market halls and old docklands.",
+    "stops":["Walk from Westminster Bridge to Tate Modern along the river.","Pick up lunch at Borough Market near London Bridge.","Ride out to Greenwich for the maritime museums and views over the Thames."],
+    "source":"https://www.expedia.com/Europe.d6022967.Destination-Travel-Guides","basis":"Expedia's typical week in London","photo":"https://images.unsplash.com/photo-1513635269975-59663e0ac1ad"
+  },
+  {
+    "id":"barcelona","name":"Barcelona","country":"Spain","region":"Europe","tag":"Design & coast","nights":7,"gateway":"New York (JFK)","price":"1,550","alt":"Mosaic architecture overlooking Barcelona from Park Guell",
+    "intro":"Barcelona moves from the straight avenues of the Eixample to the narrow lanes of the Gothic Quarter in just a few blocks. Give its architecture a few unhurried mornings, with afternoons left open for the sea.",
+    "stops":["Reserve a morning entry to the Sagrada Fam&iacute;lia.","See the city from the tiled terraces of Park G&uuml;ell.","Walk from El Born toward the beachfront at Barceloneta."],
+    "source":"https://www.expedia.com/Europe.d6022967.Destination-Travel-Guides","basis":"Expedia's typical week in Barcelona","photo":"https://www.pexels.com/photo/the-view-from-the-top-of-park-guell-in-barcelona-27278819/"
+  },
+  {
+    "id":"shanghai","name":"Shanghai","country":"China","region":"Asia","tag":"City escape","nights":6,"gateway":"Los Angeles (LAX)","price":"1,150","alt":"The Oriental Pearl Tower rises above Shanghai's waterfront",
+    "intro":"See both sides of the Huangpu: the stone facades of the Bund on one bank and the towers of Pudong on the other. Between them, make time for lanes lined with plane trees and lunch over steaming baskets of dumplings.",
+    "stops":["Walk the Bund around dusk as the Pudong skyline lights up.","Explore the rockeries and pavilions of Yu Garden.","Follow the quieter streets near Wukang Road on foot."],
+    "source":"https://www.expedia.com/East-China.d6210131.Destination-Travel-Guides","basis":"Expedia's six-night Los Angeles to Shanghai package","photo":"https://www.pexels.com/photo/oriental-pearl-tower-275289/"
+  },
+  {
+    "id":"delhi-agra","name":"New Delhi & Agra","country":"India","region":"Asia","tag":"Heritage trail","nights":5,"gateway":"New York (JFK)","price":"1,800","alt":"The Taj Mahal reflected in the long garden pool at Agra",
+    "intro":"Start in Delhi, where Mughal gardens sit within reach of busy market lanes, then travel south to Agra. Stay overnight in Agra rather than making a day trip so the Taj Mahal can be your first stop of the morning.",
+    "stops":["Trace the garden paths at Humayun's Tomb in Delhi.","Spend a morning exploring the shops and food stalls of Chandni Chowk.","Pair the Taj Mahal with Agra Fort; plan around the Taj's Friday closure."],
+    "source":"https://www.yoyotripsindia.com/blog/plan-golden-triangle-vacation-packages-usa/","basis":"YoYo Trips India's five-night Golden Triangle benchmark, adapted for two cities","photo":"https://images.unsplash.com/photo-1564507592333-c60657eea523"
+  },
+  {
+    "id":"caribbean","name":"Caribbean Islands","country":"Puerto Rico","region":"Americas","tag":"Island time","nights":4,"gateway":"New York (JFK)","price":"800","alt":"Colorful building fronts along a street in Old San Juan",
+    "intro":"For this Caribbean itinerary, make San Juan your island base. Atlantic beaches sit close enough to the old city to split a day between the sand and the blue cobbles, without moving hotels.",
+    "stops":["Follow the city walls toward Castillo San Felipe del Morro.","Spend an afternoon on the sand at Isla Verde.","Find a table in Santurce for mofongo and a late dinner."],
+    "source":"https://www.expedia.com/Old-San-Juan.d553248633981709498.Destination-Travel-Guides","basis":"Old San Juan hotel rates plus a New York return flight allowance","flightSource":"https://www.expedia.com/lp/theme-vacations/cheap-vacations/180021/Puerto-Rico-Island","photo":"https://www.pexels.com/photo/colorful-buildings-in-san-juan-puerto-rico-16686267/"
+  },
+  {
+    "id":"europe","name":"Europe by Rail","country":"France / England / Netherlands","region":"Europe","tag":"Multi-city","nights":9,"gateway":"New York (JFK)","price":"2,400","alt":"Amsterdam canal lined with narrow townhouses",
+    "intro":"Give Paris, London and Amsterdam three nights each. A rail connection between cities trades airport transfers for arrivals in the heart of town, with enough time in each place to find a favorite corner.",
+    "stops":["Begin in Paris with a riverside walk and an afternoon in the Marais.","Cross the Channel for London's theaters and food markets.","Finish in Amsterdam among the canals and the collections of the Rijksmuseum."],
+    "source":"https://www.greatvaluevacations.com/vacation-packages/europe/france?gateway=jfk&cities=paris_france","basis":"Great Value Vacations' nine-night Paris, London and Amsterdam air-and-rail benchmark","photo":"https://images.unsplash.com/photo-1512470876302-972faa2aa9a4"
+  }
+]
